@@ -39,12 +39,12 @@ export const ContactSection: React.FC = () => {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        <div className="max-w-2xl mb-12 space-y-2">
+        <div className="max-w-3xl mb-12 space-y-2.5">
           <span className="font-mono text-xs uppercase tracking-widest text-blue-400 light:text-blue-600 font-semibold">
             08 — Contact
           </span>
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-white light:text-zinc-950 tracking-tight">
-            Let&apos;s Connect
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-hero-name font-extrabold text-white light:text-zinc-950 leading-tight">
+            Let&apos;s Work Together
           </h2>
           <p className="text-base text-slate-400 light:text-zinc-600">
             Open to SOC Analyst (L1), Junior Security Analyst, and cybersecurity engineering opportunities.
