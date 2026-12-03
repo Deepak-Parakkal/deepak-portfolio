@@ -126,19 +126,19 @@ export const PORTFOLIO_DATA = {
     ],
     quickStats: [
       {
-        label: "Professional Training Institute",
-        value: "SKILLOGIC",
-        detail: "Online Cybersecurity Module • Nov 2025 – Feb 2026",
+        label: "Online Cybersecurity Module",
+        value: "Skillogic Professional Training Institute",
+        detail: "Nov 2025 – Feb 2026, Bangalore",
       },
       {
-        label: "Internship",
+        label: "Online Internship",
         value: "DigitDefense",
-        detail: "Bangalore • May – Sep 2026",
+        detail: "May – Sep 2026, Bangalore",
       },
       {
         label: "Cyber Security Student Trainee",
         value: "Offenso Hackers Academy",
-        detail: "OCSP",
+        detail: "Jun – Ongoing, Kozhikode",
       },
     ],
     tools: [
