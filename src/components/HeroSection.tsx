@@ -91,8 +91,26 @@ export const HeroSection: React.FC = () => {
 
               <div className="space-y-2">
                 <h1 className="leading-[0.95]">
-                  <span className="font-hero-name block text-5xl sm:text-7xl lg:text-[6.25rem] font-extrabold bg-gradient-to-r from-white via-white to-blue-300 light:from-zinc-950 light:via-zinc-900 light:to-blue-700 bg-clip-text text-transparent">
-                    {name}
+                  <span className="relative inline-block">
+                    <span className="font-hero-name hero-name-spark block text-5xl sm:text-7xl lg:text-[6.25rem] font-extrabold">
+                      {name}
+                    </span>
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      className="hero-glint pointer-events-none absolute -top-2 right-2 sm:right-4 w-5 h-5 sm:w-6 sm:h-6 text-blue-200 light:text-blue-500 drop-shadow-[0_0_8px_rgba(147,197,253,0.95)]"
+                      fill="currentColor"
+                    >
+                      <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+                    </svg>
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      className="hero-glint-delayed pointer-events-none absolute top-3 left-1/3 w-3.5 h-3.5 text-white light:text-blue-400 drop-shadow-[0_0_6px_rgba(255,255,255,0.95)]"
+                      fill="currentColor"
+                    >
+                      <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" />
+                    </svg>
                   </span>
                   <span className="block text-xl sm:text-2xl lg:text-3xl font-semibold text-blue-400 light:text-blue-600 mt-2.5 tracking-tight">
                     {title}
