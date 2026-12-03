@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@custom-variant light (&:where(.light, .light *));
+
+@layer base {
+  :root {
+    --ed-bg: #05070b;
+    --ed-bg-alt: #0b0f17;
+    --ed-surface: rgba(12, 16, 25, 0.78);
+    --ed-surface-hover: rgba(18, 25, 38, 0.9);
+    --ed-border: rgba(255, 255, 255, 0.09);
+    --ed-border-accent: rgba(59, 130, 246, 0.45);
+    --ed-blue: #3b82f6;
+  }
+
+  .light {
+    --ed-bg: #ffffff;
+    --ed-bg-alt: #f8fafc;
+    --ed-surface: rgba(255, 255, 255, 0.88);
+    --ed-surface-hover: rgba(248, 250, 252, 0.98);
+    --ed-border: rgba(9, 9, 11, 0.1);
+    --ed-border-accent: rgba(37, 99, 235, 0.45);
+    --ed-blue: #2563eb;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.font-display,
+h1, h2, h3, h4 {
+  font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.font-hero-name {
+  font-family: 'Bricolage Grotesque', 'Space Grotesk', system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.ed-card {
+  background: var(--ed-surface);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--ed-border);
+  box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.7);
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.light .ed-card {
+  box-shadow: 0 2px 12px -4px rgba(9, 9, 11, 0.08);
+}
+
+.ed-card-hover:hover {
+  border-color: var(--ed-border-accent);
+  background: var(--ed-surface-hover);
+  transform: translateY(-2px);
+}
+
+/* Modal surface */
+.glass-panel {
+  background: var(--ed-surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--ed-border);
+  box-shadow: 0 24px 56px -16px rgba(0, 0, 0, 0.85);
+}
+
+.light .glass-panel {
+  box-shadow: 0 20px 48px -16px rgba(9, 9, 11, 0.16);
+}
+
+/* Subtle editorial line grid */
+.bg-ed-lines {
+  background-size: 64px 64px;
+  background-image:
+    linear-gradient(to right, rgba(59, 130, 246, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.045) 1px, transparent 1px);
+}
+
+.light .bg-ed-lines {
+  background-image:
+    linear-gradient(to right, rgba(9, 9, 11, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 9, 11, 0.04) 1px, transparent 1px);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #05070b;
+}
+.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+.light ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
